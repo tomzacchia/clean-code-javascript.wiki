@@ -1,6 +1,6 @@
 # Table of Contents
 
-* [Functions should do one thing](#Functions should do one thing)
+* [Functions should do one thing](###Functions should do one thing)
 
 ### Functions should do one thing
 
